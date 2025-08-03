@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triết Lý của KTS. Võ Trọng Nghĩa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+            color: #334155; /* slate-700 */
+        }
+        .toc-link {
+            transition: all 0.2s ease-in-out;
+        }
+        .toc-link.active {
+            background-color: #10B981; /* emerald-500 */
+            color: white;
+            transform: translateX(5px);
+        }
+        .detail-panel {
+            transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="w-full max-w-6xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
+        <header class="text-center p-6 md:p-8 border-b border-gray-200 bg-gray-50">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800">Triết Lý của KTS. Võ Trọng Nghĩa</h1>
+            <p class="text-gray-500 mt-2">Khám phá những tư tưởng cốt lõi từ cuộc trò chuyện.</p>
+        </header>
+
+        <div class="flex flex-col md:flex-row min-h-[60vh]">
+            <!-- Table of Contents (Left Sidebar) -->
+            <aside class="w-full md:w-1/3 lg:w-1/4 p-6 border-b md:border-b-0 md:border-r border-gray-200">
+                <h2 class="text-xl font-bold mb-4 text-gray-700">Chủ đề chính</h2>
+                <nav>
+                    <ul id="toc-list" class="space-y-2">
+                        <li>
+                            <a href="#" class="toc-link block p-3 rounded-lg font-medium text-green-700" data-target="detail-nature">Kiến Trúc & Thiên Nhiên</a>
+                        </li>
+                        <li>
+                            <a href="#" class="toc-link block p-3 rounded-lg font-medium text-sky-700" data-target="detail-meditation">Thiền & Chánh Niệm</a>
+                        </li>
+                        <li>
+                            <a href="#" class="toc-link block p-3 rounded-lg font-medium text-amber-700" data-target="detail-priority">Quan Trọng vs. Khẩn Cấp</a>
+                        </li>
+                        <li>
+                            <a href="#" class="toc-link block p-3 rounded-lg font-medium text-rose-700" data-target="detail-healing">Chữa Lành</a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Content (Right Panel) -->
+            <main id="detail-container" class="w-full md:w-2/3 lg:w-3/4 p-6 md:p-8">
+                <div id="detail-initial" class="text-center text-gray-500 h-full flex items-center justify-center">
+                    <p class="text-lg">← Vui lòng chọn một chủ đề từ mục lục để xem nội dung.</p>
+                </div>
+
+                <div id="detail-nature" class="detail-panel hidden opacity-0 transform scale-95">
+                    <h2 class="text-2xl font-bold text-green-700 mb-4">Kiến Trúc & Thiên Nhiên</h2>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg">
+                        <li>"Kiến trúc nên đưa con người đến gần với thiên nhiên, giảm sự mất kết nối."</li>
+                        <li>"Tuổi thơ khốn khó nhưng gần gũi thiên nhiên đã ảnh hưởng sâu sắc đến phong cách thiết kế."</li>
+                        <li>"Muốn biến mỗi công trình thành một 'công viên bỏ túi' (pocket park) để chữa lành cho thành phố."</li>
+                        <li>"Sự mất kết nối với thiên nhiên là một trong những lý do gây ra bệnh tâm lý."</li>
+                    </ul>
+                </div>
+                <div id="detail-meditation" class="detail-panel hidden opacity-0 transform scale-95">
+                    <h2 class="text-2xl font-bold text-sky-700 mb-4">Thiền & Chánh Niệm</h2>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg">
+                        <li>"Thiền là con đường thoát khỏi đau khổ, như căn bệnh trầm cảm ẩn mà anh từng trải qua."</li>
+                        <li>"Chánh niệm giúp đầu óc thư giãn, làm việc sáng tạo và hiệu quả hơn rất nhiều."</li>
+                        <li>"Thực hành thiền có thể thay đổi cấu trúc não, giúp bớt sợ hãi và tăng khả năng học hỏi."</li>
+                        <li>"Công việc kiến trúc bây giờ chỉ là hệ quả của việc tu tập tốt."</li>
+                    </ul>
+                </div>
+                <div id="detail-priority" class="detail-panel hidden opacity-0 transform scale-95">
+                    <h2 class="text-2xl font-bold text-amber-700 mb-4">Quan Trọng vs. Khẩn Cấp</h2>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg">
+                        <li>"Chúng ta thường bị cuốn vào giải quyết các việc khẩn cấp mà quên đi việc thực sự quan trọng."</li>
+                        <li>"Hãy tự hỏi mỗi ngày: Việc gì là quan trọng nhất trong đời? Việc gì quan trọng nhất hôm nay?"</li>
+                        <li>"Thiền không phải việc khẩn cấp, nhưng là việc tối quan trọng để thay đổi cuộc đời."</li>
+                        <li>"Khi làm nhiều việc quan trọng, số lượng việc khẩn cấp sẽ tự động giảm đi."</li>
+                    </ul>
+                </div>
+                <div id="detail-healing" class="detail-panel hidden opacity-0 transform scale-95">
+                    <h2 class="text-2xl font-bold text-rose-700 mb-4">Chữa Lành (Con người & Trái Đất)</h2>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg">
+                        <li>"Bệnh tâm lý đến từ sự mất kết nối: mất kết nối với thiên nhiên, với chính mình."</li>
+                        <li>"Kiến trúc có thể chữa lành Trái Đất, nhưng chữa lành con người còn quan trọng hơn."</li>
+                        <li>"Thông qua thiền, chúng ta tự tạo ra 'hormone hạnh phúc' để chữa lành tâm hồn."</li>
+                        <li>"Tâm từ và tâm xả được rèn luyện qua thiền giúp ta bảo vệ con người và Trái Đất từ bên trong."</li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tocLinks = document.querySelectorAll('.toc-link');
+            const detailPanels = document.querySelectorAll('.detail-panel');
+            const initialPanel = document.getElementById('detail-initial');
+
+            function showPanel(targetId) {
+                const targetPanel = document.getElementById(targetId);
+
+                // Hide all panels
+                initialPanel.classList.add('hidden');
+                detailPanels.forEach(panel => {
+                    panel.classList.add('hidden', 'opacity-0', 'scale-95');
+                });
+
+                // Show target panel with animation
+                if (targetPanel) {
+                    targetPanel.classList.remove('hidden');
+                    setTimeout(() => {
+                        targetPanel.classList.remove('opacity-0', 'scale-95');
+                    }, 50); // small delay to trigger transition
+                }
+            }
+
+            tocLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Update active state for links
+                    tocLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+
+                    // Show the corresponding panel
+                    const targetId = this.dataset.target;
+                    showPanel(targetId);
+                });
+            });
+
+            // Optional: Auto-select the first item on load
+            if (tocLinks.length > 0) {
+                tocLinks[0].click();
+            }
+        });
+    </script>
+</body>
+</html>
